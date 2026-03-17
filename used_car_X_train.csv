@@ -1,0 +1,10 @@
+Car_Name,Age,Fuel_Type,Transmission,Kilometers_Driven,Seller_Type,Owner_Count,Condition
+Honda City,7.0,Diesel,Manual,19089.0,Dealer,1.0,Good
+Maruti Swift,9.0,Diesel,Automatic,52663.0,Individual,3.0,Good
+Toyota Innova,9.0,Petrol,Manual,85357.0,Individual,1.0,Average
+Honda City,18.0,Electric,Automatic,67223.0,Dealer,0.0,Poor
+Renault Kwid,9.0,Diesel,Manual,65546.0,Dealer,1.0,Good
+Kia Seltos,4.0,Electric,Automatic,112010.0,Individual,0.0,Average
+Renault Kwid,4.0,Electric,Manual,60058.0,Individual,2.0,Good
+Tata Nexon,9.0,CNG,Automatic,119669.0,Individual,2.0,Average
+__UNKNOWN__,9.0,__UNKNOWN__,__UNKNOWN__,66384.5,__UNKNOWN__,1.0,__UNKNOWN__

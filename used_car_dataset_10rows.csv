@@ -1,0 +1,11 @@
+Car_Name,Year_of_Manufacture,Fuel_Type,Transmission,Kilometers_Driven,Seller_Type,Owner_Count,Condition,Selling_Price
+Maruti Swift,2016,Diesel,Automatic,52663,Individual,3,Good,6.43
+Kia Seltos,2009,Diesel,Automatic,113780,Individual,0,Poor,2.91
+Honda City,2007,Electric,Automatic,67223,Dealer,0,Poor,5.87
+Renault Kwid,2021,Electric,Manual,60058,Individual,2,Good,9.93
+Kia Seltos,2021,Electric,Automatic,112010,Individual,0,Average,9.99
+Honda City,2018,Diesel,Manual,19089,Dealer,1,Good,7.59
+Tata Nexon,2016,CNG,Automatic,119669,Individual,2,Average,3.78
+Toyota Innova,2016,Petrol,Manual,85357,Individual,1,Average,3.31
+Mahindra XUV500,2016,Petrol,Automatic,112096,Dealer,3,Average,3.3
+Renault Kwid,2016,Diesel,Manual,65546,Dealer,1,Good,5.75
